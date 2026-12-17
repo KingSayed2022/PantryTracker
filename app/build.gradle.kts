@@ -9,6 +9,11 @@ android {
     namespace = "com.kingsayed.pantrytracker"
     compileSdk = 35
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
     defaultConfig {
         applicationId = "com.kingsayed.pantrytracker"
         minSdk = 23
@@ -20,6 +25,10 @@ android {
 
     buildFeatures {
         compose = true
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
     }
 
     testOptions {
